@@ -35,13 +35,13 @@ const Navbar = () => {
               <Link href="/">Home</Link>
             </li>
             <li>
-              <Link href="/">Destinations</Link>
+              <Link href="">Destinations</Link>
             </li>
             <li>
               <Link href="/">My Bookings</Link>
             </li>
-            <li>
-              <Link href="/">Admin</Link>
+             <li>
+              <Link href="/add-destinations">Destinations</Link>
             </li>
           </ul>
         </div>
@@ -52,14 +52,14 @@ const Navbar = () => {
             <Link href="/">Home</Link>
           </li>
           <li>
-            <Link href="/">Destinations</Link>
+            <Link href="">Destinations</Link>
           </li>
           <li>
             <Link href="/">My Bookings</Link>
           </li>
           <li>
-            <Link href="/">Admin</Link>
-          </li>
+              <Link href="/add-destinations">Add Destinations</Link>
+            </li>
         </ul>
       </div>
 
@@ -70,6 +70,7 @@ const Navbar = () => {
           width={150}
           height={150}
           alt="navLogo"
+          priority
         />
       </div>
 
