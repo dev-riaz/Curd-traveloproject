@@ -52,7 +52,7 @@ const Navbar = () => {
             <Link href="/">Home</Link>
           </li>
           <li>
-            <Link href="">Destinations</Link>
+            <Link href="/destination">Destinations</Link>
           </li>
           <li>
             <Link href="/">My Bookings</Link>
